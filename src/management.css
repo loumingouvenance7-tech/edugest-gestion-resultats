@@ -1,0 +1,38 @@
+.bulletin-controls { display:flex; flex-wrap:wrap; align-items:end; gap:1rem; margin:1rem 0; }
+.bulletin-controls label { display:grid; gap:.4rem; }
+.bulletin-preview { display:grid; gap:1.5rem; margin:1.5rem auto; max-width:900px; }
+.bulletin-sheet { background:#fff; color:#152943; border:1px solid #dbe3ed; border-radius:12px; padding:clamp(18px,4vw,42px); box-shadow:0 8px 28px #162d4710; }
+.bulletin-header { display:flex; align-items:center; gap:20px; border-bottom:3px solid #245c91; padding-bottom:16px; }
+.bulletin-header h2,.bulletin-header p { margin:0; }
+.bulletin-header p { color:#435873; font-size:.9rem; }
+.bulletin-logo,.school-logo-preview { width:72px; height:72px; object-fit:contain; flex:none; }
+.bulletin-monogram { display:grid; place-items:center; border-radius:12px; background:#173e66; color:white; font-size:1.6rem; font-weight:700; }
+.bulletin-title { text-align:center; margin:24px 0; }
+.bulletin-title span,.bulletin-identity small { color:#526982; font-size:.75rem; letter-spacing:.04em; }
+.bulletin-title h1 { margin:5px 0; font-size:clamp(1.5rem,3vw,2.2rem); }
+.bulletin-title p { margin:0; }
+.bulletin-identity { display:flex; flex-wrap:wrap; gap:20px; background:#eef4fa; border-radius:8px; padding:14px; margin-bottom:20px; }
+.bulletin-identity div { display:grid; gap:4px; flex:1 1 110px; }
+.bulletin-table { width:100%; border-collapse:collapse; font-size:.92rem; }
+.bulletin-table th { background:#173e66; color:white; text-align:left; }
+.bulletin-table th,.bulletin-table td { padding:9px 10px; border:1px solid #d8e1ea; vertical-align:top; }
+.bulletin-table tbody tr:nth-child(even) { background:#f3f7fb; }
+.bulletin-total { display:flex; justify-content:space-between; gap:12px; padding:14px; margin:18px 0 8px; background:#e6f0fa; border-left:4px solid #245c91; }
+.bulletin-note { font-size:.8rem; color:#435873; }
+.bulletin-signatures { display:flex; justify-content:space-between; gap:12px; margin-top:48px; font-size:.8rem; text-align:center; }
+.bulletin-signatures span { flex:1; border-top:1px solid #8292a5; padding-top:8px; }
+.bulletin-print-area { display:none; }
+.school-logo-preview { border:1px solid #dbe3ed; border-radius:8px; }
+@media print {
+  body:has(.bulletin-print-area) > :not(.bulletin-print-area) { display:none !important; }
+  body:has(.bulletin-print-area) { margin:0 !important; background:white !important; }
+  .bulletin-print-area { display:block !important; }
+  .bulletin-print-area,.bulletin-print-area * { visibility:visible !important; }
+  .bulletin-print-area .bulletin-sheet { border:0; box-shadow:none; border-radius:0; padding:0; break-after:page; }
+  .bulletin-print-area .bulletin-sheet:last-child { break-after:auto; }
+  .bulletin-table { font-size:10pt; }
+  .bulletin-table th,.bulletin-table td { padding:5px 7px; }
+  .bulletin-table tr,.bulletin-signatures,.bulletin-total { break-inside:avoid; }
+  .bulletin-table th,.bulletin-monogram { print-color-adjust:exact; -webkit-print-color-adjust:exact; }
+  @page { size:A4; margin:14mm; }
+}

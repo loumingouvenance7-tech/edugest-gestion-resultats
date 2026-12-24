@@ -1,0 +1,107 @@
+/* Shared reading and navigation styles */
+body { line-height: 1.5; }
+.sidebar { display: flex; flex-direction: column; min-height: 0; }
+.sidebar .brand, .sidebar .nav-caption { flex-shrink: 0; }
+.sidebar .side-nav {
+  display: grid; flex: 1 1 auto; min-height: 0; overflow-y: auto;
+  align-content: start; gap: 4px; padding: 2px 3px 12px 0;
+  scrollbar-width: thin; scrollbar-color: #62799c transparent;
+}
+.sidebar .sidebar-bottom {
+  position: static; flex: 0 0 auto; margin-top: 8px;
+  padding-top: 8px; border-top: 1px solid #ffffff26;
+}
+.sidebar .nav-link { font-size: 14px; line-height: 1.35; min-height: 42px; color: #d6e1f1; }
+.sidebar .nav-link.is-active, .sidebar .nav-link:hover { color: #fff; }
+.nav-caption { font-size: 11px; color: #adbed6; }
+.account-copy strong { font-size: 13px; }
+.account-copy small, .privacy-note { font-size: 12px; color: #c1cee1; }
+.breadcrumbs, .top-meta { font-size: 13px; color: #4b5d76; }
+.page-heading > div > p:last-child, .muted { font-size: 15px; color: #465973; line-height: 1.55; }
+.eyebrow { font-size: 11px; color: #365788; }
+.surface-heading h2 { font-size: 19px; }
+.data-table { font-size: 14px; }
+.data-table th { font-size: 12px; }
+.data-table td { line-height: 1.5; }
+.data-table small, .stat-card p { color: #485b74; font-size: 13px; }
+.login-form label, .login-form input { font-size: 15px; }
+.login-foot, .story-points, .story-footer { font-size: 13px; }
+.site-footer {
+  background: #10233f; color: #f2f6ff; border-top: 4px solid #3972d3;
+  padding: 26px clamp(18px, 3vw, 42px) 18px;
+  margin-top: auto; width: 100%; text-align: left;
+}
+.site-footer-inner {
+  display: flex; flex-wrap: wrap; justify-content: space-between;
+  gap: 22px 36px; max-width: 1560px; margin: 0 auto;
+}
+.footer-intro { flex: 1 1 210px; }
+.footer-brand { display: inline-flex; align-items: center; gap: 9px; font-size: 21px; font-weight: 750; color: #fff; }
+.footer-intro p { margin: 6px 0 0; color: #cbd8ec; font-size: 14px; }
+.footer-links { flex: 1 1 360px; }
+.footer-links strong { display: block; font-size: 15px; margin-bottom: 8px; }
+.footer-links > div { display: flex; flex-wrap: wrap; gap: 7px 14px; }
+.footer-links a, .footer-links button {
+  display: inline-flex; align-items: center; gap: 5px; min-height: 38px;
+  padding: 5px 8px; border: 1px solid #57708f; border-radius: 7px;
+  color: #f4f7ff; background: #1c3456; text-decoration: none;
+  font-size: 14px; font-weight: 600; cursor: pointer;
+}
+.footer-links a:hover, .footer-links button:hover { background: #294a76; text-decoration: underline; }
+.footer-links a:focus-visible, .footer-links button:focus-visible { outline: 3px solid #9ec3ff; outline-offset: 3px; }
+.footer-bottom {
+  border-top: 1px solid #49617f; color: #cbd8ec; font-size: 13px;
+  margin: 20px auto 0; padding-top: 13px; max-width: 1560px;
+}
+.login-layout, .public-programs { display: flex; flex-direction: column; min-height: 100vh; }
+.login-layout .login-page { min-height: 75vh; flex: 1; }
+.login-layout .login-story, .login-layout .login-panel { min-height: 0; }
+.login-layout .login-panel { min-height: 420px; }
+.login-layout .public-program-entry { position: static; align-self: flex-end; margin: 12px 18px; }
+.public-programs .public-catalog { flex: 1; }
+@media (max-width: 620px) {
+  .site-footer { padding: 20px 16px 15px; }
+  .site-footer-inner { display: grid; gap: 14px; }
+  .footer-links a, .footer-links button { min-height: 44px; }
+  .login-layout .login-story { min-height: 230px; }
+  .login-layout .login-panel { min-height: 340px; }
+}
+@media print { .site-footer { display: none !important; } }
+
+/* Readable controls and supporting text throughout the workspace */
+.data-form label, .dialog-card label, .select-inline, .report-filters label { font-size: 14px; color: #344860; }
+.data-form input, .data-form select, .dialog-card input, .select-inline select,
+.grade-table input, .grade-table select, .login-form input { font-size: 15px; min-height: 42px; }
+.data-form small, .inline-help, .body-copy, .empty-state p { font-size: 14px; color: #485b74; }
+.button-primary, .button-secondary, .button-quiet, .link-action { font-size: 14px; }
+.button-primary, .button-secondary, .button-quiet { min-height: 42px; }
+.search-control input { font-size: 14px; }
+.data-table td, .data-table td strong, .data-table td input, .data-table td select { font-size: 14px; color: #293c54; }
+.data-table td small, .data-table th { font-size: 13px; color: #465973; }
+.stat-card p, .system-check p, .quick-actions small, .notice-card span,
+.teacher-row small, .assessment-summary span, .status-pill, .publish-state { font-size: 13px; }
+.system-check strong, .quick-actions strong, .notice-card strong, .teacher-row strong,
+.assessment-summary strong { font-size: 15px; }
+.flash { font-size: 14px; }
+@media (max-width: 620px) {
+  .top-meta { font-size: 0; }
+  .breadcrumbs { font-size: 13px; }
+  .stat-card p { font-size: 13px; }
+}
+@media print {
+  .data-table td, .data-table th { font-size: inherit; }
+}
+
+/* Workspace surfaces */
+.main-area { background: #f3f6fb; }
+.topbar { box-shadow: 0 1px 8px #10233f0a; }
+.page-heading h1 { color: #10233f; font-size: clamp(27px, 2.8vw, 36px); }
+.surface { border-color: #d7e1ed; box-shadow: 0 4px 16px #10233f0a; }
+.nav-link svg { flex-shrink: 0; }
+.nav-link span, .footer-links a, .footer-links button { overflow-wrap: anywhere; }
+.footer-links a, .footer-links button { text-align: left; }
+@media (prefers-contrast: more) {
+  .site-footer, .sidebar { background: #07162b; }
+  .footer-links a, .footer-links button { border-color: #b9d1f6; }
+  .muted, .data-form small, .data-table td small { color: #26364e; }
+}
