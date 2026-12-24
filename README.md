@@ -62,3 +62,12 @@ Pour compléter les brouillons, utilisez les guides pédagogiques ministériels 
 - **Inscriptions & paiements** permet d’enregistrer les inscriptions, les frais, les versements partiels, leur mode et le mois concerné. Les listes et récapitulatifs se filtrent par cycle, classe et mois. Les annulations de versements conservent leur motif. Les paiements sont des écritures de suivi, sans encaissement bancaire ou mobile intégré.
 
 Les tables sont initialisées par `npm run init-management` depuis `server` sur une installation existante. Sauvegardez la base avant toute migration. Les nouvelles tables sont également incluses dans `server/schema.sql`.
+## Démarrage sur un hébergeur
+
+Le projet dispose d’un Dockerfile et de la commande `npm run start:hosted`. Cette commande sert l’interface compilée et l’API sous une même adresse. Elle utilise le port fourni par l’hébergeur et une instance MySQL configurée pour l’application.
+
+La construction du conteneur exécute la compilation de l’interface. Pour un lancement sans conteneur, exécutez `npm ci --include=dev`, `npm ci --prefix server --omit=dev`, `npm run build -- --configLoader runner`, puis `npm run start:hosted`.
+
+Initialisez une base MySQL dédiée avant utilisation avec les scripts décrits plus haut. Le démarrage hébergé ne copie aucune base locale. L’application actuelle ne garantit pas la séparation des données entre écoles. Réservez cette version à une démonstration sans données réelles tant que cette séparation n’a pas été validée.
+
+GitHub Pages héberge uniquement le catalogue de présentation du dossier `docs`. L’application de gestion nécessite un hébergeur exécutant Node.js et MySQL.
