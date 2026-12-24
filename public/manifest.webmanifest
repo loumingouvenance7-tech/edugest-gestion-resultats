@@ -1,0 +1,12 @@
+{
+  "name": "EduGest — Gestion académique",
+  "short_name": "EduGest",
+  "description": "Gestion des dossiers, évaluations et résultats académiques.",
+  "lang": "fr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "background_color": "#f4f7fb",
+  "theme_color": "#10233f",
+  "icons": [{ "src": "/favicon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" }]
+}
